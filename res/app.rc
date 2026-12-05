@@ -1,0 +1,27 @@
+#include <winver.h>
+1 24 "app.manifest"
+32512 ICON "app.ico"
+1 VERSIONINFO
+FILEVERSION 1,1,0,0
+PRODUCTVERSION 1,1,0,0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040704B0"
+    BEGIN
+      VALUE "CompanyName", "GPU Tuner contributors"
+      VALUE "FileDescription", "GPU Tuner"
+      VALUE "FileVersion", "1.1.0.0"
+      VALUE "InternalName", "GpuTuner"
+      VALUE "OriginalFilename", "GpuTuner.exe"
+      VALUE "ProductName", "GPU Tuner"
+      VALUE "ProductVersion", "1.1.0.0"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x0407, 1200
+  END
+END

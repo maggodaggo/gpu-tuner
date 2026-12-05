@@ -1,0 +1,6 @@
+out/
+shots/
+*.res
+*.exe
+!docs/**
+missing-translations.txt
